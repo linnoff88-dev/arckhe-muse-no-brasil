@@ -1,6 +1,6 @@
 # muse-no-brasil
 
-[![Muse in Brazil — the kit to start without surprises](guia/assets/banner-en.jpg)](https://inematds.github.io/muse-no-brasil/guia/en/)
+[![Muse in Brazil — the kit to start without surprises](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-muse-no-brasil/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,7 +17,7 @@ Just read and paste into Muse; there's nothing to install.
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/muse-no-brasil/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-muse-no-brasil/guia/en/**
 
 ## Getting started
 
@@ -45,7 +45,7 @@ On the following days, follow `kit/primeira-semana.md`.
 3. 🧠 Before connecting email or payment: `kit/checklist-seguranca.md`.
 4. 🧠 Day 7: decide on the plan with `kit/qual-plano.md`.
 
-Three INEMA views: **Kit** = this repo. **Roadmap** = the week in `kit/primeira-semana.md`. **Playbook**: not applicable (there is no system to build).
+Three ARCKHÉ AI views: **Kit** = this repo. **Roadmap** = the week in `kit/primeira-semana.md`. **Playbook**: not applicable (there is no system to build).
 
 ## Where the facts come from
 
@@ -55,4 +55,4 @@ launch; Mercado Livre and Amazon were left out. The use of conversations to trai
 
 ---
 
-Independent analysis, not affiliated with Meta · Free projects and courses: https://inema.club
+Independent analysis, not affiliated with Meta · Free projects and courses: https://linnoff88-dev.github.io/arckhe-muse-no-brasil

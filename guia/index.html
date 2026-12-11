@@ -5,16 +5,17 @@
 -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muse no Brasil — o kit grátis para usar o agente da Meta sem susto</title>
-<meta name="description" content="Kit grátis e independente do INEMA para usar o Muse, o agente pessoal da Meta, no Brasil: pedidos prontos, regras de segurança, qual plano escolher e a primeira semana com um passo por dia.">
+<meta name="description" content="Kit grátis e independente do ARCKHÉ AI para usar o Muse, o agente pessoal da Meta, no Brasil: pedidos prontos, regras de segurança, qual plano escolher e a primeira semana com um passo por dia.">
 <meta property="og:title" content="Muse no Brasil — kit grátis">
-<meta property="og:description" content="O Muse chegou ao Brasil. Ele faz por você. Você decide até onde. Kit grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/muse-no-brasil/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/muse-no-brasil/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/muse-no-brasil/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/muse-no-brasil/guia/es/">
+<meta property="og:description" content="O Muse chegou ao Brasil. Ele faz por você. Você decide até onde. Kit grátis no arckhe, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-muse-no-brasil/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-muse-no-brasil/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-muse-no-brasil/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-muse-no-brasil/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -22,19 +23,19 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -44,7 +45,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -56,7 +57,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -65,11 +66,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -162,7 +163,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -199,7 +200,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -281,12 +282,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -365,9 +366,7 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-muse-no-brasil" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#partes">4 partes</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Números</a>
@@ -409,7 +408,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">Em uma frase</p>
-  <p class="frase"><strong>Você quer que o Muse trabalhe por você sem correr o risco de ele gastar o que não devia.</strong> Este kit gratuito do INEMA traz o caminho da primeira semana, em quatro partes:</p>
+  <p class="frase"><strong>Você quer que o Muse trabalhe por você sem correr o risco de ele gastar o que não devia.</strong> Este kit gratuito do ARCKHÉ AI traz o caminho da primeira semana, em quatro partes:</p>
   <ul class="tres-j">
     <li><b>os pedidos prontos</b>: 15 pedidos para copiar e colar;</li>
     <li><b>as regras de segurança</b>: 8 regras antes de conectar e-mail ou cartão;</li>
@@ -507,7 +506,7 @@
       <p>Um exemplo é o mini-app: uma ferramenta que o Muse monta a partir da sua descrição e que você guarda e volta a usar, como um controle de gastos do mês (a Meta chama isso de Espaços).</p>
       <p class="analogia"><b>Como no dia a dia:</b> é a lista que você entrega a quem vai ao mercado. Com marca, quantidade e preço máximo escritos, a pessoa não volta com outra coisa.</p>
       <ul class="chips"><li>preço e compras</li><li>viagem</li><li>rotina</li><li>mini-app</li><li>trabalho</li></ul>
-      <p class="origem">No kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/pedidos-prontos.md" target="_blank" rel="noopener">os 15 pedidos prontos</a>.</p>
+      <p class="origem">No kit: <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil/blob/main/kit/pedidos-prontos.md" target="_blank" rel="noopener">os 15 pedidos prontos</a>.</p>
       </div>
     </article>
 
@@ -536,7 +535,7 @@
       <p>São 8 regras para ler antes de deixar o Muse agir por você: começar pelo que não mexe em dinheiro, conectar um serviço por vez, preferir só leitura, deixar banco e cartão por último, ler o pedido de aprovação inteiro e revisar as conexões toda semana. E um sinal de alerta: se ele pedir para aprovar algo que você não pediu, ou o valor estiver diferente do que você viu na loja, negue.</p>
       <p class="analogia"><b>Como no dia a dia:</b> a chave que você deixa com quem vai regar as plantas. Você entrega a chave do portão, não a do cofre.</p>
       <ul class="chips"><li>só leitura primeiro</li><li>um serviço por vez</li><li>cartão por último</li><li>revisão semanal</li></ul>
-      <p class="origem">No kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/checklist-seguranca.md" target="_blank" rel="noopener">o checklist de segurança</a>.</p>
+      <p class="origem">No kit: <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil/blob/main/kit/checklist-seguranca.md" target="_blank" rel="noopener">o checklist de segurança</a>.</p>
       </div>
     </article>
 
@@ -565,7 +564,7 @@
       <p>Grátis (R$ 0, com uma cota de uso que renova sozinha), Power (R$ 86 por mês) ou Máximo (R$ 429 por mês). São os valores vistos no app no lançamento: a Meta não publicou tabela oficial para o Brasil, então confira no app antes de assinar. A regra: use o grátis por duas semanas. O Power só vale se você bater no limite antes da metade da semana, em tarefa que usaria de verdade. O Máximo, só se você já vive no limite do Power.</p>
       <p class="analogia"><b>Como no dia a dia:</b> o plano de celular. Você descobre quanto usa no plano básico antes de pagar pelo maior.</p>
       <ul class="chips"><li>comece no grátis</li><li>2 semanas</li><li>Power se o limite acabar cedo</li></ul>
-      <p class="origem">No kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/qual-plano.md" target="_blank" rel="noopener">qual plano escolher</a>.</p>
+      <p class="origem">No kit: <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil/blob/main/kit/qual-plano.md" target="_blank" rel="noopener">qual plano escolher</a>.</p>
       </div>
     </article>
 
@@ -592,7 +591,7 @@
       <p>Um passo por dia: entrar e ligar o WhatsApp, comparar o preço de algo que você ia comprar mesmo, ligar um alerta, conectar o e-mail só com leitura, criar o primeiro mini-app, achar as assinaturas esquecidas e, no dia 7, revisar as conexões e decidir o plano. No fim da semana você sabe o que o Muse resolve na sua rotina, sem ter dado acesso ao seu dinheiro.</p>
       <p class="analogia"><b>Como no dia a dia:</b> a primeira semana num emprego novo. Ninguém recebe a chave do caixa no primeiro dia.</p>
       <ul class="chips"><li>7 dias</li><li>um pedido por dia</li><li>sem cartão</li></ul>
-      <p class="origem">No kit: <a href="https://github.com/inematds/muse-no-brasil/blob/main/kit/primeira-semana.md" target="_blank" rel="noopener">a primeira semana</a>.</p>
+      <p class="origem">No kit: <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil/blob/main/kit/primeira-semana.md" target="_blank" rel="noopener">a primeira semana</a>.</p>
       </div>
     </article>
   </div>
@@ -694,7 +693,7 @@
     <div class="bloco">
       <h3>O kit não promete</h3>
       <ul class="lista">
-        <li><div><strong>Ser da Meta.</strong><span>É uma análise independente do INEMA, sem vínculo com a Meta.</span></div></li>
+        <li><div><strong>Ser da Meta.</strong><span>É uma análise independente do ARCKHÉ AI, sem vínculo com a Meta.</span></div></li>
         <li><div><strong>Preço oficial.</strong><span>Os valores dos planos são os vistos no app no lançamento. Confira no app antes de assinar.</span></div></li>
         <li><div><strong>O tamanho do plano grátis.</strong><span>O limite no Brasil não foi divulgado.</span></div></li>
         <li><div><strong>Que todo parceiro esteja na sua conta.</strong><span>Alguns pedidos dependem disso.</span></div></li>
@@ -722,9 +721,9 @@
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer só ler, sem abrir o Muse?</h3><p class="mut">As quatro partes do kit são textos curtos que você lê no celular: <a href="https://github.com/inematds/muse-no-brasil/tree/main/kit" target="_blank" rel="noopener">a pasta do kit</a> traz os pedidos, as regras, os planos e a semana.</p></div>
-    <div class="bloco"><h3>Onde está o kit?</h3><p class="mut">Não há nada para instalar. O kit inteiro está numa pasta pública no GitHub, um site onde qualquer um lê os arquivos de graça, sem cadastro: <a href="https://github.com/inematds/muse-no-brasil" target="_blank" rel="noopener">github.com/inematds/muse-no-brasil</a>. O Muse você abre pelo app, pelo site ou pelo WhatsApp.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O kit é só texto. A <a href="https://github.com/inematds/muse-no-brasil#readme" target="_blank" rel="noopener">página de apresentação do kit</a> resume as quatro partes e o caminho do início ao fim.</p></div>
+    <div class="bloco"><h3>Quer só ler, sem abrir o Muse?</h3><p class="mut">As quatro partes do kit são textos curtos que você lê no celular: <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil/tree/main/kit" target="_blank" rel="noopener">a pasta do kit</a> traz os pedidos, as regras, os planos e a semana.</p></div>
+    <div class="bloco"><h3>Onde está o kit?</h3><p class="mut">Não há nada para instalar. O kit inteiro está numa pasta pública no GitHub, um site onde qualquer um lê os arquivos de graça, sem cadastro: <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-muse-no-brasil</a>. O Muse você abre pelo app, pelo site ou pelo WhatsApp.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Não. O kit é só texto. A <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil#readme" target="_blank" rel="noopener">página de apresentação do kit</a> resume as quatro partes e o caminho do início ao fim.</p></div>
   </div>
 </div></div></section>
 
@@ -754,7 +753,7 @@
   <p class="kicker">Perguntas</p>
   <h2>Perguntas antes de começar</h2>
   <div class="faq">
-    <details><summary>O kit é da Meta?</summary><p>Não. É uma análise independente do INEMA, sem vínculo com a Meta. Nada aqui é selo ou recomendação da empresa.</p></details>
+    <details><summary>O kit é da Meta?</summary><p>Não. É uma análise independente do ARCKHÉ AI, sem vínculo com a Meta. Nada aqui é selo ou recomendação da empresa.</p></details>
     <details><summary>Preciso pagar alguma coisa?</summary><p>O kit é grátis. O Muse tem um plano grátis com cota que renova sozinha; os planos pagos apareciam no app no lançamento por R$ 86 e R$ 429 por mês.</p></details>
     <details><summary>Funciona no WhatsApp?</summary><p>Sim, com liberação gradual e fora das contas Business. Também funciona no app (iPhone e Android) e no site.</p></details>
     <details><summary>Ele compra sozinho?</summary><p>Ele pede a sua aprovação antes de comprar. E hoje, com a maioria dos parceiros, o que ele faz é pesquisar e comparar.</p></details>
@@ -766,7 +765,7 @@
 <!-- ========== FECHO ========== -->
 <section class="fecho"><div class="wrap">
   <h2>E você: deixaria o Muse comprar por você?</h2>
-  <p>Conte a sua resposta e veja outros kits no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>. O kit Muse no Brasil é grátis, direto na internet.</p>
+  <p>Conte a sua resposta e veja outros kits no <a href="https://linnoff88-dev.github.io/arckhe-muse-no-brasil" target="_blank" rel="noopener">arckhe</a>. O kit Muse no Brasil é grátis, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o primeiro pedido</a></div>
 </div></section>
 
@@ -774,9 +773,9 @@
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Muse no Brasil · kit do INEMA · análise independente, sem vínculo com a Meta</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/muse-no-brasil" target="_blank" rel="noopener">GitHub</a>
+    <span>Muse no Brasil · kit do ARCKHÉ AI · análise independente, sem vínculo com a Meta</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-muse-no-brasil" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-muse-no-brasil" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>
